@@ -1,0 +1,4 @@
+paste code ini ke cmd :
+
+cd /d C:\xampp\htdocs\explore-medan
+C:\xampp\php\php.exe database\admin.php [akun yang ingin dijadikan admin]

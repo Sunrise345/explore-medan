@@ -1,0 +1,36 @@
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Cache
+.cache/
+tmp/
+temp/
+
+# Backup database
+*.sql.zip
+*.sql.gz
+
+# Dependency jika nanti digunakan
+vendor/
+node_modules/
+
+# Local database credentials
+/config/database.php

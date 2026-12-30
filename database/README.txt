@@ -1,0 +1,1 @@
+Impor hanya explore_medan.sql pada database baru.

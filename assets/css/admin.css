@@ -1,0 +1,646 @@
+/* ==========================================
+   EXPLORE MEDAN
+   ADMINISTRATOR DASHBOARD
+   TAHAP 4
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: dark;
+
+    --gold: #D4AD59;
+    --line: #41454e;
+    --charcoal: #17191C;
+    --slate: #30343B;
+    --cream: #F2EDE3;
+    --white: #FFFFFF;
+}
+
+/* ==========================================
+   DASAR
+========================================== */
+
+body {
+    margin: 0;
+
+    background: var(--charcoal);
+    color: var(--cream);
+
+    font: 15px/1.5 "Segoe UI", sans-serif;
+}
+
+/* ==========================================
+   LAYOUT UTAMA
+========================================== */
+
+.layout {
+    display: grid;
+
+    grid-template-columns:
+        225px
+        minmax(0, 1fr);
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+aside {
+    background: #202328;
+
+    padding: 32px 20px;
+
+    min-height: 100vh;
+
+    border-right: 1px solid var(--line);
+}
+
+b {
+    letter-spacing: 2px;
+
+    font-size: 13px;
+    color: var(--gold);
+}
+
+nav {
+    display: grid;
+
+    gap: 5px;
+
+    margin: 36px 0;
+}
+
+a {
+    color: var(--gold);
+
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+nav a {
+    padding: 12px;
+
+    color: var(--white);
+
+    border-radius: 8px;
+
+    transition:
+        background .2s,
+        color .2s;
+}
+
+nav a:hover,
+[aria-current] {
+    background: var(--slate);
+
+    color: var(--gold);
+
+    text-decoration: none;
+}
+
+[aria-current] {
+    box-shadow:
+        inset 3px 0 var(--gold);
+}
+
+/* ==========================================
+   KONTEN UTAMA
+========================================== */
+
+main {
+    width: 100%;
+
+    max-width: 1320px;
+
+    margin: auto;
+
+    padding: 30px 4%;
+
+    align-self: start;
+
+    margin-block: 0;
+}
+
+/* ==========================================
+   HEADER
+========================================== */
+
+header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+}
+
+header div {
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+main > header {
+    padding-bottom: 20px;
+
+    border-bottom: 1px solid var(--line);
+}
+
+/* ==========================================
+   TIPOGRAFI
+========================================== */
+
+h1 {
+    font: normal clamp(32px, 4vw, 48px) Georgia;
+
+    margin: 24px 0;
+}
+
+h2 {
+    font-size: 19px;
+
+    margin: 0 0 14px;
+}
+
+header h2 {
+    margin: 0;
+}
+
+small {
+    display: block;
+
+    color: #BEC4CF;
+
+    font-size: 13px;
+}
+
+header small {
+    display: inline;
+
+    color: var(--gold);
+
+    letter-spacing: 2px;
+
+    font-size: 11px;
+}
+
+/* ==========================================
+   KARTU STATISTIK
+========================================== */
+
+.stats,
+.work {
+    display: grid;
+
+    gap: 18px;
+
+    align-items: start;
+}
+
+.stats {
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    margin-bottom: 24px;
+}
+
+.box {
+    min-width: 0;
+
+    background: #23262C;
+
+    border: 1px solid var(--line);
+
+    border-radius: 15px;
+
+    padding: 22px;
+
+    overflow-wrap: anywhere;
+}
+
+.stats a {
+    transition:
+        border-color .2s,
+        background .2s;
+}
+
+.stats a:hover {
+    border-color: var(--gold);
+
+    background: #292D34;
+
+    text-decoration: none;
+}
+
+strong {
+    display: block;
+
+    font: 38px Georgia;
+
+    color: var(--white);
+
+    margin-top: 12px;
+}
+
+/* ==========================================
+   AREA PENGELOLAAN DATA
+========================================== */
+
+.work {
+    grid-template-columns:
+        minmax(290px, 2fr)
+        minmax(0, 3fr);
+}
+
+/* ==========================================
+   FORMULIR
+========================================== */
+
+label {
+    display: block;
+
+    margin-bottom: 16px;
+}
+
+input,
+textarea,
+select,
+button,
+.btn {
+    font: inherit;
+
+    padding: 10px 13px;
+
+    color: var(--white);
+
+    border: 1px solid #616772;
+
+    border-radius: 8px;
+
+    background: var(--slate);
+}
+
+input,
+textarea,
+select {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 6px;
+
+    resize: vertical;
+}
+
+input::placeholder {
+    color: #ABB1BB;
+}
+
+textarea {
+    min-height: 130px;
+}
+
+input[type="file"] {
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+input[type="file"]::file-selector-button {
+    padding: 8px 12px;
+
+    margin-right: 10px;
+
+    background: var(--gold);
+
+    color: var(--charcoal);
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+/* ==========================================
+   TOMBOL
+========================================== */
+
+button,
+.btn {
+    display: inline-block;
+
+    cursor: pointer;
+
+    transition:
+        background .2s,
+        border-color .2s;
+}
+
+button:hover,
+.btn:hover {
+    border-color: var(--gold);
+
+    text-decoration: none;
+}
+
+.btn {
+    color: var(--charcoal);
+
+    background: var(--gold);
+
+    font-weight: 600;
+
+    border-color: transparent;
+
+    margin-right: 8px;
+}
+
+.btn:hover {
+    background: #E6C477;
+}
+
+:focus-visible {
+    outline: 2px solid var(--gold);
+
+    outline-offset: 3px;
+}
+
+/* ==========================================
+   PREVIEW FOTO
+========================================== */
+
+#preview {
+    width: 100%;
+
+    max-height: 190px;
+
+    object-fit: contain;
+
+    margin-bottom: 14px;
+
+    border-radius: 9px;
+
+    background: #17191C;
+}
+
+/* ==========================================
+   TABEL
+========================================== */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    text-align: left;
+
+    margin-top: 16px;
+}
+
+th,
+td {
+    padding: 13px 4px;
+
+    border-bottom: 1px solid var(--line);
+
+    overflow-wrap: anywhere;
+}
+
+th {
+    color: #BEC4CF;
+
+    font-size: 13px;
+}
+
+tbody tr {
+    transition: background .2s;
+}
+
+tbody tr:hover {
+    background: #FFFFFF05;
+}
+
+td img {
+    width: 68px;
+
+    height: 48px;
+
+    object-fit: cover;
+
+    float: left;
+
+    border-radius: 6px;
+
+    margin-right: 12px;
+}
+
+.work :is(th, td):last-child {
+    width: 140px;
+
+    text-align: right;
+}
+
+td form {
+    display: inline-block;
+
+    margin-left: 8px;
+}
+
+/* ==========================================
+   TOMBOL HAPUS
+========================================== */
+
+.danger {
+    color: #FFB2A7;
+}
+
+button.danger:hover {
+    background: #572C30;
+
+    border-color: #E28383;
+}
+
+/* ==========================================
+   NOTIFIKASI
+========================================== */
+
+.marked {
+    background: #403826;
+}
+
+[role="status"]:not(.danger) {
+    color: #ABE4BD;
+
+    border-left: 4px solid #74C790;
+}
+
+[role="status"].danger {
+    border-left: 4px solid #E28383;
+}
+
+#empty {
+    color: #BEC4CF;
+
+    text-align: center;
+
+    padding: 20px 0;
+}
+
+/* ==========================================
+   HALAMAN AKSES DITOLAK
+========================================== */
+
+.denied {
+    min-height: 100vh;
+
+    display: grid;
+
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            #17191CFA,
+            #17191CAA
+        ),
+
+        url('../images/Istana-maimun.webp')
+        center / cover;
+}
+
+.denied main {
+    margin-block: auto;
+}
+
+.denied h1 {
+    color: var(--cream);
+
+    font-size: clamp(40px, 6vw, 80px);
+}
+
+.denied p {
+    color: #E2E2E2;
+
+    font-size: 17px;
+
+    margin-bottom: 28px;
+}
+
+.denied form {
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 1050px) {
+
+    .layout {
+        display: block;
+    }
+
+    aside {
+        min-height: 0;
+
+        padding: 18px 4%;
+
+        border-right: none;
+
+        border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+        display: flex;
+
+        flex-wrap: wrap;
+
+        margin: 10px 0;
+    }
+
+    nav a {
+        padding: 9px;
+    }
+
+}
+
+/* ==========================================
+   RESPONSIVE SMARTPHONE
+========================================== */
+
+@media (max-width: 760px) {
+
+    .work {
+        grid-template-columns: 100%;
+    }
+
+    .stats {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    .box {
+        padding: 15px;
+    }
+
+    .work :is(th, td):last-child {
+        width: 85px;
+    }
+
+    td form {
+        display: block;
+
+        margin: 6px 0 0;
+    }
+
+    td img {
+        float: none;
+
+        display: block;
+
+        margin-bottom: 6px;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 16px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    main {
+        padding: 22px 4%;
+    }
+
+    strong {
+        font-size: 32px;
+    }
+
+    .denied p {
+        font-size: 15px;
+    }
+
+}
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none; }
+}
