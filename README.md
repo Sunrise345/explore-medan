@@ -1,4 +1,4 @@
-# EXPLORE MEDAN - TAHAP 2
+# EXPLORE MEDAN
 
 ## Teknologi
 
